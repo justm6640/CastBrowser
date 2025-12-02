@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>CastBrowser</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="controls">
+        <input type="text" id="url-input" placeholder="Enter URL (e.g. google.com)">
+        <button id="go-button">Go</button>
+        <button id="cast-button" disabled>Cast</button>
+    </div>
+    <div id="browser-container">
+        <webview id="view" src="about:blank"></webview>
+    </div>
+    <script src="renderer.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "castbrowser",
+  "version": "1.0.0",
+  "description": "A simple Electron browser",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^39.2.4"
+  },
+  "dependencies": {
+    "chromecast-api": "^0.4.2"
+  }
+}
